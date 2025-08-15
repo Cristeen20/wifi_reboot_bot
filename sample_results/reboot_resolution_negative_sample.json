@@ -1,0 +1,98 @@
+[
+    {
+        "role": "user",
+        "content": "hi I have an issue with my network"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm here to help. Can you tell me more about the issue you're facing with your network?"
+    },
+    {
+        "role": "user",
+        "content": "I am unable to connect to the network from any devices"
+    },
+    {
+        "role": "assistant",
+        "content": "When did you first notice this issue with connectivity?"
+    },
+    {
+        "role": "user",
+        "content": "since morning I am facing this issue"
+    },
+    {
+        "role": "assistant",
+        "content": "Have you tried restarting your router to see if that helps with the connectivity problem?"
+    },
+    {
+        "role": "user",
+        "content": "not yet"
+    },
+    {
+        "role": "assistant",
+        "content": "Can you tell me if there are any specific error messages or lights on the router indicating an issue?"
+    },
+    {
+        "role": "user",
+        "content": "no"
+    },
+    {
+        "role": "assistant",
+        "content": "Are all the devices in your home experiencing the same connectivity issue, or is it specific to certain devices?"
+    },
+    {
+        "role": "user",
+        "content": "yes "
+    },
+    {
+        "role": "assistant",
+        "content": "Thank you for providing that information. Can you describe the type of devices that are unable to connect to the network?"
+    },
+    {
+        "role": "user",
+        "content": "mobile, tv etc"
+    },
+    {
+        "role": "assistant",
+        "content": "Thank you for sharing that. It seems like a few devices are affected. To assist you better, could you tell me if you have tried any troubleshooting steps before contacting us?"
+    },
+    {
+        "role": "user",
+        "content": "no I haven't"
+    },
+    {
+        "role": "assistant",
+        "content": "Thank you for letting me know. To better understand the issue, could you describe if the network appears in the list of available networks on the devices but you're unable to connect, or if it doesn't even appear in the list?"
+    },
+    {
+        "role": "user",
+        "content": "the wifi appears in the list but once i connect it gets disconnected"
+    },
+    {
+        "role": "assistant",
+        "content": "To initiate a router reboot, please follow these steps:\n\n1. Locate the power cord of your router.\n2. Disconnect the power cord from the back of the router.\n3. Wait for about 10-15 seconds.\n4. Reconnect the power cord to the router.\n5. Wait for the router to fully restart and reconnect to the internet.\n\nOnce the router has rebooted, check if your WiFi connectivity issue is resolved. Let me know if you need further assistance."
+    },
+    {
+        "role": "user",
+        "content": "okay Thanks I can try the same"
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome! Please go ahead with the router reboot, and let me know if that resolves the connectivity issue. If you encounter any further issues or need assistance, feel free to reach out. Have a great day!"
+    },
+    {
+        "role": "user",
+        "content": "I did the same but the issue still persist"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry to hear that the router reboot did not resolve the issue. I apologize for any inconvenience this may have caused. \nSince the issue persists even after the reboot, there might be a need for further troubleshooting or assistance. I recommend reaching out to your Internet Service Provider (ISP) for additional support. \nIf you have any other questions or need further assistance, feel free to let me know. Have a great day!"
+    },
+    {
+        "role": "user",
+        "content": "Thank you"
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome! If you need help in the future, don't hesitate to reach out. Have a wonderful day!"
+    }
+]
